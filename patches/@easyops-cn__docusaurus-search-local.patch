@@ -1,8 +1,8 @@
 diff --git a/CHANGELOG.md b/CHANGELOG.md
 deleted file mode 100644
-index 0482efb317d6ca097ce8e6b9fb30e4d51aa4e1d0..0000000000000000000000000000000000000000
+index ffd26a28fb58ee0cf740eb92e0784753a15bfa68..0000000000000000000000000000000000000000
 diff --git a/dist/client/client/theme/SearchBar/SearchBar.jsx b/dist/client/client/theme/SearchBar/SearchBar.jsx
-index 14f54733d9e4851dd7f82ccd8fcb1b2896632b70..f9b2f2d0729fcc0457a2b449e0cf2e1cad2c5410 100644
+index 10ef222e098d751b8f0d402585c6643909af9ed3..8bc2e8fbbcdccfa94c65057ef27c7cf467c04dbe 100644
 --- a/dist/client/client/theme/SearchBar/SearchBar.jsx
 +++ b/dist/client/client/theme/SearchBar/SearchBar.jsx
 @@ -30,22 +30,7 @@ async function fetchAutoCompleteJS() {
@@ -46,9 +46,9 @@ index 14f54733d9e4851dd7f82ccd8fcb1b2896632b70..f9b2f2d0729fcc0457a2b449e0cf2e1c
 +        })} hidden={hidden}
      // Manually make the search bar be LTR even if in RTL
      dir="ltr">
-       <input placeholder={translate({
+       <svg aria-hidden="true" className={styles.searchIcon} focusable="false" viewBox="0 0 16 16">
 diff --git a/dist/client/client/theme/SearchBar/SearchBar.module.css b/dist/client/client/theme/SearchBar/SearchBar.module.css
-index dd8b024b7d403b54c7bdf2d2cab41d8e9ddcaf0f..758878967c08e37bdc5e41f4bbfeb5eaeeb5961b 100644
+index 4397cded5f561fb4b4b36da5e989abdf974d1d6c..7a86066a9106b751ff425a29bccc48a02e51d314 100644
 --- a/dist/client/client/theme/SearchBar/SearchBar.module.css
 +++ b/dist/client/client/theme/SearchBar/SearchBar.module.css
 @@ -222,10 +222,6 @@ html[data-theme="dark"] .noResultsIcon {
@@ -59,6 +59,6 @@ index dd8b024b7d403b54c7bdf2d2cab41d8e9ddcaf0f..758878967c08e37bdc5e41f4bbfeb5ea
 -  margin-left: 16px;
 -}
 -
- .searchBarContainer .searchBarLoadingRing {
-   display: none;
+ .searchIcon {
    position: absolute;
+   top: 50%;
